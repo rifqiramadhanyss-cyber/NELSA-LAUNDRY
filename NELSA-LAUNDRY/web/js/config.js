@@ -1,4 +1,4 @@
-export const SUPABASE_URL = "https://muuwxjhrtphfbszmnwlg.supabase.co/rest/v1/";
+export const SUPABASE_URL = "https://muuwxjhrtphfbszmnwlg.supabase.co";
 export const SUPABASE_ANON_KEY = "sb_publishable_kRgu_sg0K9kYJJ6XQ3dbQA_CEP7B_Ay";
 export const QRIS_IMAGE_URL = "";
 export const BRAND_NAME = "NELSA LAUNDRY";
